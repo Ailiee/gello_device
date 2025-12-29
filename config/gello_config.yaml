@@ -1,0 +1,20 @@
+DUAL_ARM:
+  namespace: ""
+  com_port: "/dev/gello"
+  publish_rate_hz: 500.0
+
+  left_topic: "/left/gello/joint_states"
+  left_num_joints: 7
+  left_joint_ids: [1, 2, 3, 4, 5, 6, 7, 8]
+  left_joint_signs: [1, 1, 1, 1, 1, 1, -1]
+  left_best_offsets: [4.712, 4.712, 1.571, 6.283, 0.000, 0.000, 1.571]
+  left_gripper: true
+  left_gripper_range_rad: [-0.593, 0.488]
+
+  right_topic: "/right/gello/joint_states"
+  right_num_joints: 7
+  right_joint_ids: [9, 10, 11, 12, 13, 14, 15, 16]
+  right_joint_signs: [1, -1, 1, 1, 1, 1, -1]
+  right_best_offsets: [3.142, 3.142, 3.142, 6.283, 3.142, 4.712, 1.571]
+  right_gripper: true
+  right_gripper_range_rad: [2.6, 3.541]
